@@ -24,8 +24,7 @@ final class ConfigurationTest extends TestCase
         $config = $processor->processConfiguration(new Configuration(), []);
 
         $expected = [
-            'groups' => [
-            ],
+            'groups' => [],
         ];
 
         self::assertSame($expected, $config);
