@@ -58,8 +58,7 @@ final class MenuCompilerPassTest extends TestCase
 
     public function testProcessWithEmptyGroups(): void
     {
-        $this->container->setParameter('nucleos_menu.groups', [
-        ]);
+        $this->container->setParameter('nucleos_menu.groups', []);
 
         $compiler = new MenuCompilerPass();
         $compiler->process($this->container);
